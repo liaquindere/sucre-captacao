@@ -1,8 +1,6 @@
-# Só o deck cifrado vai para o GitHub. Fontes, imagens e o teaser ficam locais.
+# Só o deck cifrado vai para o GitHub. Fontes, imagens, dist/ e o teaser ficam locais.
 *
 !.gitignore
 !README.md
 !.nojekyll
-!dist/
-dist/*
-!dist/index.html
+!index.html
